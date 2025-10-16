@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+}
+
+.nav {
+    display: flex;
+    gap: 10px;
+    background: #333;
+    padding: 10px;
+}
+
+.nav a,
+.nav button {
+    color: white;
+    text-decoration: none;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.form-container {
+    background: white;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+}
+
+.job-card {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+}
